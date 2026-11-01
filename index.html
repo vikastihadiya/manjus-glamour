@@ -1326,6 +1326,79 @@
             font-size: 20px;
         }
 
+
+        /* =====================================================
+           IMAGE LIGHTBOX
+        ====================================================== */
+        .image-lightbox {
+            position: fixed;
+            inset: 0;
+            z-index: 10000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 22px;
+            background: rgba(12, 10, 12, .92);
+            backdrop-filter: blur(5px);
+        }
+        .image-lightbox.open { display: flex; }
+        .image-lightbox-content {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            width: min(1100px, 100%);
+            max-height: 100%;
+        }
+        .image-lightbox-image {
+            display: block;
+            max-width: 100%;
+            max-height: 78vh;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            border-radius: 10px;
+            box-shadow: 0 18px 65px rgba(0,0,0,.45);
+        }
+        .image-lightbox-caption {
+            color: #fff;
+            font-size: 14px;
+            text-align: center;
+            max-width: 90%;
+        }
+        .image-lightbox-close,
+        .image-lightbox-nav {
+            position: absolute;
+            display: grid;
+            place-items: center;
+            width: 44px;
+            height: 44px;
+            border: 1px solid rgba(255,255,255,.35);
+            border-radius: 50%;
+            color: #fff;
+            background: rgba(25,20,24,.72);
+            font-size: 25px;
+            cursor: pointer;
+        }
+        .image-lightbox-close { top: -8px; right: -8px; }
+        .image-lightbox-nav { top: 50%; transform: translateY(-50%); }
+        .image-lightbox-nav[hidden] { display: none !important; }
+        .image-lightbox-prev { left: 8px; }
+        .image-lightbox-next { right: 8px; }
+        .image-zoom-target { cursor: zoom-in; }
+        .image-zoom-target:focus-visible {
+            outline: 3px solid #b88762;
+            outline-offset: 3px;
+        }
+        @media (max-width: 600px) {
+            .image-lightbox { padding: 12px; }
+            .image-lightbox-image { max-height: 72vh; }
+            .image-lightbox-close { top: 4px; right: 4px; }
+            .image-lightbox-prev { left: 4px; }
+            .image-lightbox-next { right: 4px; }
+        }
+
         /* =====================================================
            RESPONSIVE
         ====================================================== */
@@ -2684,6 +2757,16 @@
 <!-- =========================================================
      JAVASCRIPT
 ========================================================== -->
+
+<div class="image-lightbox" id="imageLightbox" aria-hidden="true">
+    <div class="image-lightbox-content" role="dialog" aria-modal="true" aria-label="Expanded image">
+        <button class="image-lightbox-close" type="button" aria-label="Close image viewer">&times;</button>
+        <button class="image-lightbox-nav image-lightbox-prev" type="button" aria-label="Previous image">&#8249;</button>
+        <img class="image-lightbox-image" id="imageLightboxImage" src="" alt="">
+        <button class="image-lightbox-nav image-lightbox-next" type="button" aria-label="Next image">&#8250;</button>
+        <div class="image-lightbox-caption" id="imageLightboxCaption"></div>
+    </div>
+</div>
 
 <script>
 
@@ -5436,6 +5519,120 @@ window.addEventListener(
 
     }
 );
+
+
+/* =========================================================
+   CLICK-TO-ENLARGE IMAGE VIEWER
+   Applies to public gallery and image sections only.
+========================================================= */
+(function setupImageLightbox() {
+    const lightbox = document.getElementById("imageLightbox");
+    const largeImage = document.getElementById("imageLightboxImage");
+    const caption = document.getElementById("imageLightboxCaption");
+    if (!lightbox || !largeImage || !caption) return;
+
+    const sectionSelectors = [
+        "#servicesGrid",
+        "#bridalPackagesGrid",
+        "#brideGalleryGrid",
+        "#workGalleryGrid",
+        "#customerGalleryGrid",
+        "#beforeAfterGrid",
+        "#teamGrid",
+        "#reviewsGrid"
+    ];
+    const sectionSelector = sectionSelectors.join(",");
+    let imageList = [];
+    let activeIndex = 0;
+    let lastFocused = null;
+
+    function collectImages() {
+        return Array.from(document.querySelectorAll(
+            sectionSelectors.map(selector => `${selector} img`).join(",")
+        )).filter(img => img.isConnected && img.src && img.getClientRects().length);
+    }
+
+    function showImage(index) {
+        if (!imageList.length) return;
+        activeIndex = (index + imageList.length) % imageList.length;
+        const img = imageList[activeIndex];
+        largeImage.src = img.currentSrc || img.src;
+        largeImage.alt = img.alt || "Expanded gallery image";
+        const card = img.closest("article, .service-card, .team-card, .review-card");
+        const heading = card && card.querySelector("h2,h3,h4,strong");
+        caption.textContent = (heading && heading.textContent.trim()) || img.alt || "";
+        const hasMultiple = imageList.length > 1;
+        lightbox.querySelector(".image-lightbox-prev").hidden = !hasMultiple;
+        lightbox.querySelector(".image-lightbox-next").hidden = !hasMultiple;
+    }
+
+    function openImage(img) {
+        imageList = collectImages();
+        activeIndex = imageList.indexOf(img);
+        if (activeIndex < 0) {
+            imageList = [img];
+            activeIndex = 0;
+        }
+        lastFocused = document.activeElement;
+        showImage(activeIndex);
+        lightbox.classList.add("open");
+        lightbox.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+        lightbox.querySelector(".image-lightbox-close").focus();
+    }
+
+    function closeImage() {
+        lightbox.classList.remove("open");
+        lightbox.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+        largeImage.src = "";
+        if (lastFocused && typeof lastFocused.focus === "function") lastFocused.focus();
+    }
+
+    document.addEventListener("click", event => {
+        const img = event.target.closest(`${sectionSelector} img`);
+        if (img) {
+            event.preventDefault();
+            openImage(img);
+        }
+    });
+
+    document.addEventListener("keydown", event => {
+        if (lightbox.classList.contains("open")) return;
+        if (event.key === "Enter" || event.key === " ") {
+            const img = event.target.closest && event.target.closest(`${sectionSelector} img`);
+            if (img) {
+                event.preventDefault();
+                openImage(img);
+            }
+        }
+    });
+
+    lightbox.querySelector(".image-lightbox-close").addEventListener("click", closeImage);
+    lightbox.querySelector(".image-lightbox-prev").addEventListener("click", () => showImage(activeIndex - 1));
+    lightbox.querySelector(".image-lightbox-next").addEventListener("click", () => showImage(activeIndex + 1));
+    lightbox.addEventListener("click", event => {
+        if (event.target === lightbox) closeImage();
+    });
+    document.addEventListener("keydown", event => {
+        if (!lightbox.classList.contains("open")) return;
+        if (event.key === "Escape") closeImage();
+        if (event.key === "ArrowLeft") showImage(activeIndex - 1);
+        if (event.key === "ArrowRight") showImage(activeIndex + 1);
+    });
+
+    function makeImagesFocusable() {
+        document.querySelectorAll(`${sectionSelector} img`).forEach(img => {
+            img.classList.add("image-zoom-target");
+            if (!img.hasAttribute("tabindex")) img.setAttribute("tabindex", "0");
+            if (!img.hasAttribute("role")) img.setAttribute("role", "button");
+            if (!img.hasAttribute("aria-label")) img.setAttribute("aria-label", "Enlarge image");
+        });
+    }
+    makeImagesFocusable();
+    const observer = new MutationObserver(makeImagesFocusable);
+    observer.observe(document.body, { childList: true, subtree: true });
+})();
 
 </script>
 
