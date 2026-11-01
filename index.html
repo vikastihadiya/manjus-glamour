@@ -828,3 +828,4616 @@
 
         .gallery-caption strong {
             display: block;
+            font-size: 14px;
+        }
+
+        .gallery-caption span {
+            display: block;
+            font-size: 11px;
+            opacity: .8;
+        }
+
+        /* =====================================================
+           BEFORE AFTER
+        ====================================================== */
+
+        .before-after-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .before-after-card {
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 15px;
+        }
+
+        .before-after-images {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .before-after-images div {
+            aspect-ratio: 1;
+            overflow: hidden;
+            border-radius: 13px;
+            background: #e7ded5;
+            position: relative;
+        }
+
+        .before-after-images img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .before-after-label {
+            position: absolute;
+            bottom: 8px;
+            left: 8px;
+            padding: 4px 8px;
+            background: rgba(0,0,0,.65);
+            color: #fff;
+            border-radius: 999px;
+            font-size: 10px;
+            font-weight: 700;
+        }
+
+        .before-after-card h3 {
+            font-family: "Playfair Display", serif;
+            margin-top: 15px;
+            font-size: 23px;
+            font-weight: 500;
+        }
+
+        .before-after-card p {
+            color: var(--muted);
+            font-size: 13px;
+            margin-top: 4px;
+        }
+
+        /* =====================================================
+           OFFERS
+        ====================================================== */
+
+        .offers-section {
+            background: var(--dark);
+            color: #fff;
+        }
+
+        .offers-section .section-heading p {
+            color: #cfc6bf;
+        }
+
+        .offers-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .offer-card {
+            background: #fff;
+            color: var(--dark);
+            border-radius: 22px;
+            overflow: hidden;
+        }
+
+        .offer-image {
+            aspect-ratio: 16 / 9;
+            background: #e5dbd0;
+        }
+
+        .offer-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .offer-body {
+            padding: 23px;
+        }
+
+        .offer-body h3 {
+            font-family: "Playfair Display", serif;
+            font-size: 27px;
+            font-weight: 500;
+        }
+
+        .offer-body p {
+            margin-top: 7px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .offer-prices {
+            margin-top: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: #999;
+        }
+
+        .new-price {
+            font-weight: 800;
+            color: var(--gold-dark);
+            font-size: 20px;
+        }
+
+        .offer-validity {
+            margin-top: 8px;
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        /* =====================================================
+           TEAM
+        ====================================================== */
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .team-card {
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .team-image {
+            aspect-ratio: 1 / 1;
+            background: #e7ded5;
+        }
+
+        .team-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .team-body {
+            padding: 20px;
+        }
+
+        .team-body h3 {
+            font-family: "Playfair Display", serif;
+            font-size: 25px;
+            font-weight: 500;
+        }
+
+        .team-role {
+            color: var(--gold-dark);
+            font-size: 12px;
+            font-weight: 700;
+            margin-top: 3px;
+        }
+
+        .team-body p {
+            color: var(--muted);
+            font-size: 13px;
+            margin-top: 8px;
+        }
+
+        /* =====================================================
+           TESTIMONIALS
+        ====================================================== */
+
+        .reviews-section {
+            background: #eee6dc;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .review-card {
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 25px;
+        }
+
+        .stars {
+            color: var(--gold);
+            letter-spacing: 2px;
+            margin-bottom: 14px;
+        }
+
+        .review-card blockquote {
+            font-family: "Playfair Display", serif;
+            font-size: 20px;
+            line-height: 1.45;
+        }
+
+        .review-author {
+            margin-top: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .review-avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            overflow: hidden;
+            background: #e7ded5;
+            flex-shrink: 0;
+        }
+
+        .review-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .review-author strong {
+            display: block;
+            font-size: 13px;
+        }
+
+        .review-author span {
+            display: block;
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        /* =====================================================
+           FAQ
+        ====================================================== */
+
+        .faq-list {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            margin-bottom: 10px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            width: 100%;
+            background: transparent;
+            border: 0;
+            padding: 19px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            text-align: left;
+            font-weight: 700;
+        }
+
+        .faq-answer {
+            display: none;
+            padding: 0 19px 19px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .faq-item.open .faq-answer {
+            display: block;
+        }
+
+        /* =====================================================
+           CONTACT
+        ====================================================== */
+
+        .contact-section {
+            background: var(--dark);
+            color: #fff;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 45px;
+        }
+
+        .contact-copy h2 {
+            font-family: "Playfair Display", serif;
+            font-size: clamp(38px,5vw,62px);
+            font-weight: 500;
+            line-height: 1.05;
+        }
+
+        .contact-copy p {
+            margin-top: 18px;
+            color: #cfc6bf;
+        }
+
+        .contact-details {
+            margin-top: 28px;
+            display: grid;
+            gap: 14px;
+        }
+
+        .contact-detail {
+            padding: 17px;
+            border: 1px solid rgba(255,255,255,.12);
+            border-radius: 14px;
+        }
+
+        .contact-detail span {
+            display: block;
+            color: #a99f98;
+            font-size: 10px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .contact-detail strong {
+            display: block;
+            margin-top: 4px;
+        }
+
+        .contact-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 25px;
+        }
+
+        .map-box {
+            min-height: 430px;
+            border-radius: 25px;
+            background:
+                linear-gradient(
+                    135deg,
+                    #49403a,
+                    #292522
+                );
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 35px;
+        }
+
+        .map-box h3 {
+            font-family: "Playfair Display", serif;
+            font-size: 34px;
+            font-weight: 500;
+        }
+
+        .map-box p {
+            color: #cfc6bf;
+            margin-top: 10px;
+        }
+
+        /* =====================================================
+           FOOTER
+        ====================================================== */
+
+        footer {
+            background: #171513;
+            color: #fff;
+            padding: 35px 0;
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        footer p {
+            color: #aaa09a;
+            font-size: 12px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+            font-size: 12px;
+        }
+
+        /* =====================================================
+           FLOATING BUTTONS
+        ====================================================== */
+
+        .floating-actions {
+            position: fixed;
+            right: 18px;
+            bottom: 90px;
+            z-index: 900;
+            display: grid;
+            gap: 10px;
+        }
+
+        .floating-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            color: #fff;
+            box-shadow: 0 8px 25px rgba(0,0,0,.18);
+            font-size: 20px;
+        }
+
+        .floating-call {
+            background: var(--dark);
+        }
+
+        .floating-whatsapp {
+            background: #25d366;
+        }
+
+        .mobile-booking-bar {
+            display: none;
+        }
+
+        /* =====================================================
+           MODAL
+        ====================================================== */
+
+        .modal {
+            position: fixed;
+            inset: 0;
+            z-index: 5000;
+            background: rgba(0,0,0,.7);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .modal.open {
+            display: flex;
+        }
+
+        .modal-box {
+            width: min(720px, 100%);
+            max-height: 90vh;
+            overflow: auto;
+            background: #fff;
+            border-radius: 22px;
+            padding: 28px;
+            position: relative;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            width: 38px;
+            height: 38px;
+            border: 0;
+            border-radius: 50%;
+            background: #f0ebe5;
+            font-size: 20px;
+        }
+
+        /* =====================================================
+           RESPONSIVE
+        ====================================================== */
+
+        @media (max-width: 1000px) {
+
+            .nav-links {
+                gap: 13px;
+            }
+
+            .nav-links a:nth-child(n+7) {
+                display: none;
+            }
+
+            .hero-grid,
+            .booking-grid,
+            .about-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding: 70px 0;
+            }
+
+            .hero-visual {
+                min-height: 420px;
+            }
+
+            .services-grid,
+            .offers-grid,
+            .team-grid,
+            .reviews-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 700px) {
+
+            .container {
+                width: min(100% - 28px, 1180px);
+            }
+
+            .section {
+                padding: 65px 0;
+            }
+
+            .nav-inner {
+                min-height: 68px;
+            }
+
+            .menu-btn {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                left: 14px;
+                right: 14px;
+                top: 72px;
+                background: #fff;
+                border: 1px solid var(--border);
+                border-radius: 16px;
+                padding: 12px;
+                box-shadow: var(--shadow);
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .nav-links.open {
+                display: flex;
+            }
+
+            .nav-links a {
+                padding: 10px;
+            }
+
+            .nav-links a:nth-child(n+7) {
+                display: block;
+            }
+
+            .brand-text strong {
+                font-size: 15px;
+            }
+
+            .brand-text span {
+                font-size: 7px;
+            }
+
+            .hero-copy h1 {
+                font-size: 55px;
+            }
+
+            .hero-copy p {
+                font-size: 16px;
+            }
+
+            .hero-visual {
+                min-height: 330px;
+                border-radius: 25px;
+            }
+
+            .hero-visual-inner {
+                padding: 25px;
+            }
+
+            .hero-visual-content h2 {
+                font-size: 32px;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-group.full {
+                grid-column: auto;
+            }
+
+            .services-grid,
+            .offers-grid,
+            .team-grid,
+            .reviews-grid,
+            .bridal-grid,
+            .before-after-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .about-card {
+                padding: 35px;
+                min-height: 320px;
+            }
+
+            .booking-form {
+                padding: 22px;
+            }
+
+            .contact-actions {
+                display: grid;
+            }
+
+            .contact-actions .btn {
+                width: 100%;
+            }
+
+            .floating-actions {
+                bottom: 85px;
+            }
+
+            .mobile-booking-bar {
+                position: fixed;
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 7px;
+                left: 10px;
+                right: 10px;
+                bottom: 10px;
+                z-index: 950;
+                padding: 7px;
+                border-radius: 16px;
+                background: rgba(41,37,34,.96);
+                box-shadow: 0 12px 35px rgba(0,0,0,.25);
+            }
+
+            .mobile-booking-bar a {
+                min-height: 42px;
+                display: grid;
+                place-items: center;
+                color: #fff;
+                font-size: 11px;
+                font-weight: 700;
+                border-radius: 10px;
+            }
+
+            .mobile-booking-bar a:nth-child(2) {
+                background: #25d366;
+            }
+
+            .mobile-booking-bar a:nth-child(3) {
+                background: var(--gold);
+            }
+
+            footer {
+                padding-bottom: 90px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- =========================================================
+     LOADER
+========================================================== -->
+
+<div id="siteLoader">
+    <div class="loader-inner">
+        <h1>MANJU'S</h1>
+        <p>THE WORLD OF GLAMOUR</p>
+    </div>
+</div>
+
+
+<!-- =========================================================
+     NAVIGATION
+========================================================== -->
+
+<header class="navbar">
+
+    <div class="container nav-inner">
+
+        <a href="#home" class="brand">
+
+            <div class="brand-mark">
+                M
+            </div>
+
+            <div class="brand-text">
+                <strong>Manju's</strong>
+                <span>The World of Glamour</span>
+            </div>
+
+        </a>
+
+
+        <button
+            class="menu-btn"
+            id="menuBtn"
+            aria-label="Open menu"
+        >
+            ☰
+        </button>
+
+
+        <nav
+            class="nav-links"
+            id="navLinks"
+        >
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#bridal">Bridal</a>
+            <a href="#work">Our Work</a>
+            <a href="#offers">Offers</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+
+            <a
+                href="#booking"
+                class="btn btn-dark"
+            >
+                BOOK APPOINTMENT
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================================
+     HERO
+========================================================== -->
+
+<main>
+
+<section
+    class="hero"
+    id="home"
+>
+
+    <div class="container hero-grid">
+
+        <div class="hero-copy">
+
+            <div class="eyebrow">
+                MAKEUP ARTIST • MAKEUP STUDIO
+            </div>
+
+            <h1>
+                BEAUTY,
+                <span>ELEVATED.</span>
+            </h1>
+
+            <p>
+                A refined beauty experience by
+                Manju Chaudhary, creating elegant
+                makeup and beauty looks in Rohini,
+                New Delhi.
+            </p>
+
+            <div class="hero-actions">
+
+                <a
+                    href="#booking"
+                    class="btn btn-dark"
+                >
+                    BOOK APPOINTMENT
+                </a>
+
+                <a
+                    href="#services"
+                    class="btn btn-outline"
+                >
+                    EXPLORE SERVICES
+                </a>
+
+            </div>
+
+
+            <div class="trust-strip">
+
+                <div class="trust-item">
+                    <strong>4.9</strong>
+                    <span>Rated</span>
+                </div>
+
+                <div class="trust-item">
+                    <strong>1300+</strong>
+                    <span>Client Reviews</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-visual">
+
+            <div class="hero-visual-inner">
+
+                <div class="hero-visual-content">
+
+                    <div class="eyebrow">
+                        ROHINI • NEW DELHI
+                    </div>
+
+                    <h2>
+                        Your beauty,
+                        your moment.
+                    </h2>
+
+                    <p>
+                        Makeup • Beauty • Bridal
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     BOOKING
+========================================================== -->
+
+<section
+    class="section booking-section"
+    id="booking"
+>
+
+    <div class="container booking-grid">
+
+        <div class="booking-copy">
+
+            <div class="eyebrow">
+                APPOINTMENT REQUEST
+            </div>
+
+            <h2>
+                Let's create
+                your look.
+            </h2>
+
+            <p>
+                Send an appointment request and
+                the studio can get back to you
+                regarding availability.
+            </p>
+
+            <p>
+                This is an appointment request,
+                not an instant booking confirmation.
+            </p>
+
+        </div>
+
+
+        <form
+            class="booking-form"
+            id="appointmentForm"
+        >
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label for="appointmentName">
+                        Name
+                    </label>
+
+                    <input
+                        id="appointmentName"
+                        type="text"
+                        required
+                        placeholder="Your name"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="appointmentPhone">
+                        Phone
+                    </label>
+
+                    <input
+                        id="appointmentPhone"
+                        type="tel"
+                        required
+                        placeholder="Your phone number"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="appointmentEmail">
+                        Email
+                    </label>
+
+                    <input
+                        id="appointmentEmail"
+                        type="email"
+                        placeholder="Your email"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="appointmentService">
+                        Service
+                    </label>
+
+                    <select id="appointmentService">
+
+                        <option value="">
+                            Select a service
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="appointmentDate">
+                        Preferred Date
+                    </label>
+
+                    <input
+                        id="appointmentDate"
+                        type="date"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="appointmentTime">
+                        Preferred Time
+                    </label>
+
+                    <input
+                        id="appointmentTime"
+                        type="time"
+                    >
+
+                </div>
+
+
+                <div class="form-group full">
+
+                    <label for="appointmentMessage">
+                        Message
+                    </label>
+
+                    <textarea
+                        id="appointmentMessage"
+                        placeholder="Tell us anything important about your appointment..."
+                    ></textarea>
+
+                </div>
+
+            </div>
+
+
+            <label class="consent">
+
+                <input
+                    id="privacyConsent"
+                    type="checkbox"
+                    required
+                >
+
+                <span>
+                    I agree that my information may be used
+                    to respond to this appointment request.
+                </span>
+
+            </label>
+
+
+            <button
+                type="submit"
+                class="btn btn-dark"
+                id="appointmentSubmit"
+            >
+                SEND APPOINTMENT REQUEST
+            </button>
+
+
+            <button
+                type="button"
+                class="btn btn-gold"
+                id="whatsappAppointment"
+                style="margin-top:10px;width:100%;"
+            >
+                REQUEST VIA WHATSAPP
+            </button>
+
+
+            <div
+                id="appointmentMessage"
+                class="form-message"
+            ></div>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     ABOUT
+========================================================== -->
+
+<section
+    class="section"
+    id="about"
+>
+
+    <div class="container about-grid">
+
+        <div class="about-card">
+
+            <div class="eyebrow">
+                ABOUT THE STUDIO
+            </div>
+
+            <h3>
+                Beauty with
+                intention.
+            </h3>
+
+            <p>
+                Manju's The World of Glamour
+            </p>
+
+        </div>
+
+
+        <div class="about-content">
+
+            <div class="eyebrow">
+                MANJU CHAUDHARY
+            </div>
+
+            <h2>
+                A personalised
+                approach to beauty.
+            </h2>
+
+            <p>
+                Every appointment is an opportunity
+                to create a look that feels elegant,
+                comfortable and uniquely yours.
+            </p>
+
+            <p>
+                Explore the services, bridal work,
+                gallery and offers managed by the
+                studio.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     SERVICES
+========================================================== -->
+
+<section
+    class="section"
+    id="services"
+>
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="eyebrow">
+                SERVICES
+            </div>
+
+            <h2>
+                Beauty services,
+                tailored to you.
+            </h2>
+
+            <p>
+                Services shown here are loaded directly
+                from the studio's admin panel.
+            </p>
+
+        </div>
+
+
+        <div class="search-box">
+
+            <input
+                type="search"
+                id="serviceSearch"
+                placeholder="Search services..."
+            >
+
+        </div>
+
+
+        <div
+            class="filter-row"
+            id="serviceFilters"
+        ></div>
+
+
+        <div
+            class="services-grid"
+            id="servicesGrid"
+        >
+
+            <div class="empty-state">
+                Loading services...
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     BRIDAL
+========================================================== -->
+
+<section
+    class="section bridal-section"
+    id="bridal"
+>
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="eyebrow">
+                BRIDAL EXPERIENCE
+            </div>
+
+            <h2>
+                Bridal beauty,
+                thoughtfully created.
+            </h2>
+
+            <p>
+                Bridal packages and bridal work
+                are managed through the admin panel.
+            </p>
+
+        </div>
+
+
+        <div
+            class="bridal-grid"
+            id="bridalPackagesGrid"
+        >
+
+            <div class="empty-state">
+                Loading bridal packages...
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     BRIDE & GIRLS GALLERY
+========================================================== -->
+
+<section
+    class="section"
+    id="brideGallerySection"
+>
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="eyebrow">
+                BRIDE & GIRLS
+            </div>
+
+            <h2>
+                Moments of glamour.
+            </h2>
+
+            <p>
+                Bridal and girls' photographs uploaded
+                through the admin panel appear here.
+            </p>
+
+        </div>
+
+
+        <div
+            class="gallery-grid"
+            id="brideGalleryGrid"
+        >
+
+            <div class="empty-state">
+                Loading gallery...
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     OUR WORK
+========================================================== -->
+
+<section
+    class="section"
+    id="work"
+>
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="eyebrow">
+                OUR WORK
+            </div>
+
+            <h2>
+                The glamour gallery.
+            </h2>
+
+            <p>
+                Portfolio images uploaded by the admin
+                are displayed automatically.
+            </p>
+
+        </div>
+
+
+        <div
+            class="gallery-grid"
+            id="workGalleryGrid"
+        >
+
+            <div class="empty-state">
+                Loading work...
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CUSTOMER GALLERY
+========================================================== -->
+
+<section
+    class="section"
+    id="customers"
+>
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="eyebrow">
+                OUR CUSTOMERS
+            </div>
+
+            <h2>
+                Real customers,
+                real glamour.
+            </h2>
+
+            <p>
+                Only customer photographs marked as
+                visible and consented are displayed.
+            </p>
+
+        </div>
+
+
+        <div
+            class="gallery-grid"
+            id="customerGalleryGrid"
+        >
+
+            <div class="empty-state">
+                Loading customer gallery...
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     BEFORE / AFTER
+========================================================== -->
+
+<section
+    class="section"
+    id="beforeAfter"
+>
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="eyebrow">
+                TRANSFORMATIONS
+            </div>
+
+            <h2>
+                Before & after.
+            </h2>
+
+            <p>
+                Transformation photographs managed
+                from the admin panel.
+            </p>
+
+        </div>
+
+
+        <div
+            class="before-after-grid"
+            id="beforeAfterGrid"
+        >
+
+            <div class="empty-state">
+                Loading transformations...
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     OFFERS
+========================================================== -->
+
+<section
+    class="section offers-section"
+    id="offers"
+>
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="eyebrow">
+                SPECIAL OFFERS
+            </div>
+
+            <h2>
+                Current offers.
+            </h2>
+
+            <p>
+                Offers, prices and validity dates
+                are controlled from the admin panel.
+            </p>
+
+        </div>
+
+
+        <div
+            class="offers-grid"
+            id="offersGrid"
+        >
+
+            <div class="empty-state">
+                Loading offers...
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     TEAM
+========================================================== -->
+
+<section
+    class="section"
+    id="team"
+>
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="eyebrow">
+                OUR TEAM
+            </div>
+
+            <h2>
+                Meet the people
+                behind the glamour.
+            </h2>
+
+        </div>
+
+
+        <div
+            class="team-grid"
+            id="teamGrid"
+        >
+
+            <div class="empty-state">
+                Loading team...
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     REVIEWS
+========================================================== -->
+
+<section
+    class="section reviews-section"
+    id="reviews"
+>
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="eyebrow">
+                CUSTOMER REVIEWS
+            </div>
+
+            <h2>
+                What our customers say.
+            </h2>
+
+        </div>
+
+
+        <div
+            class="reviews-grid"
+            id="reviewsGrid"
+        >
+
+            <div class="empty-state">
+                Loading reviews...
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FAQ
+========================================================== -->
+
+<section
+    class="section"
+    id="faq"
+>
+
+    <div class="container">
+
+        <div class="section-heading center">
+
+            <div class="eyebrow">
+                FAQ
+            </div>
+
+            <h2>
+                Frequently asked questions.
+            </h2>
+
+        </div>
+
+
+        <div
+            class="faq-list"
+            id="faqList"
+        >
+
+            <div class="empty-state">
+                Loading FAQs...
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CONTACT
+========================================================== -->
+
+<section
+    class="section contact-section"
+    id="contact"
+>
+
+    <div class="container contact-grid">
+
+        <div class="contact-copy">
+
+            <div class="eyebrow">
+                FIND US
+            </div>
+
+            <h2>
+                Your next
+                beauty moment
+                starts here.
+            </h2>
+
+            <p>
+                Visit Manju's The World of Glamour
+                in Rohini, New Delhi.
+            </p>
+
+
+            <div class="contact-details">
+
+                <div class="contact-detail">
+
+                    <span>
+                        Address
+                    </span>
+
+                    <strong id="contactAddress">
+                        F-22/170, 2nd Floor,
+                        Sector 3, Rohini,
+                        New Delhi - 110085
+                    </strong>
+
+                </div>
+
+
+                <div class="contact-detail">
+
+                    <span>
+                        Phone
+                    </span>
+
+                    <strong>
+                        <a href="tel:+918826774495">
+                            +91 88267 74495
+                        </a>
+                    </strong>
+
+                </div>
+
+
+                <div class="contact-detail">
+
+                    <span>
+                        Email
+                    </span>
+
+                    <strong>
+                        <a href="mailto:manjustudio83@gmail.com">
+                            manjustudio83@gmail.com
+                        </a>
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="contact-actions">
+
+                <a
+                    href="tel:+918826774495"
+                    class="btn btn-light"
+                >
+                    CALL NOW
+                </a>
+
+                <a
+                    href="https://wa.me/918826774495"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-gold"
+                >
+                    WHATSAPP
+                </a>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=F-22%2F170%202nd%20Floor%20Sector%203%20Rohini%20New%20Delhi%20110085"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-outline"
+                    style="color:#fff;border-color:#fff;"
+                >
+                    GET DIRECTIONS
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="map-box">
+
+            <div>
+
+                <div class="eyebrow">
+                    ROHINI • NEW DELHI
+                </div>
+
+                <h3>
+                    Manju's The World of Glamour
+                </h3>
+
+                <p>
+                    F-22/170, 2nd Floor,
+                    Sector 3, Rohini,
+                    New Delhi - 110085
+                </p>
+
+                <br>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=F-22%2F170%202nd%20Floor%20Sector%203%20Rohini%20New%20Delhi%20110085"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-light"
+                >
+                    OPEN GOOGLE MAPS
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================== -->
+
+<footer>
+
+    <div class="container footer-inner">
+
+        <p>
+            © <span id="currentYear"></span>
+            Manju's The World of Glamour.
+            All rights reserved.
+        </p>
+
+
+        <div class="footer-links">
+
+            <a
+                href="https://instagram.com/manjuchaudharyy?igshid=YmMyMTA2M2Y="
+                target="_blank"
+                rel="noopener"
+            >
+                Instagram
+            </a>
+
+            <a
+                href="https://youtube.com/c/ManjuStudio"
+                target="_blank"
+                rel="noopener"
+            >
+                YouTube
+            </a>
+
+            <a href="admin.html">
+                Admin
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================================
+     FLOATING BUTTONS
+========================================================== -->
+
+<div class="floating-actions">
+
+    <a
+        href="tel:+918826774495"
+        class="floating-btn floating-call"
+        aria-label="Call"
+    >
+        ☎
+    </a>
+
+    <a
+        href="https://wa.me/918826774495"
+        target="_blank"
+        rel="noopener"
+        class="floating-btn floating-whatsapp"
+        aria-label="WhatsApp"
+    >
+        💬
+    </a>
+
+</div>
+
+
+<!-- =========================================================
+     MOBILE BOOKING BAR
+========================================================== -->
+
+<div class="mobile-booking-bar">
+
+    <a href="tel:+918826774495">
+        CALL
+    </a>
+
+    <a
+        href="https://wa.me/918826774495"
+        target="_blank"
+        rel="noopener"
+    >
+        WHATSAPP
+    </a>
+
+    <a href="#booking">
+        BOOK
+    </a>
+
+</div>
+
+
+<!-- =========================================================
+     SERVICE MODAL
+========================================================== -->
+
+<div
+    class="modal"
+    id="serviceModal"
+>
+
+    <div class="modal-box">
+
+        <button
+            class="modal-close"
+            id="closeServiceModal"
+            aria-label="Close"
+        >
+            ×
+        </button>
+
+        <div id="serviceModalContent"></div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================== -->
+
+<script>
+
+"use strict";
+
+
+/* =========================================================
+   BUSINESS DATA
+========================================================= */
+
+const MANJU = {
+
+    name: "Manju's The World of Glamour",
+
+    artist: "Manju Chaudhary",
+
+    phone: "+91 88267 74495",
+
+    whatsapp: "918826774495",
+
+    email: "manjustudio83@gmail.com",
+
+    address:
+        "F-22/170, 2nd Floor, Sector 3, Rohini, New Delhi - 110085",
+
+    instagram:
+        "https://instagram.com/manjuchaudharyy?igshid=YmMyMTA2M2Y=",
+
+    youtube:
+        "https://youtube.com/c/ManjuStudio"
+
+};
+
+
+/* =========================================================
+   DOM HELPERS
+========================================================= */
+
+function $(id) {
+    return document.getElementById(id);
+}
+
+
+/* =========================================================
+   ESCAPE HTML
+========================================================= */
+
+function escapeHTML(value) {
+
+    if (value === null || value === undefined) {
+        return "";
+    }
+
+    return String(value)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+}
+
+
+/* =========================================================
+   SAFE URL
+========================================================= */
+
+function safeUrl(value) {
+
+    if (!value) {
+        return "";
+    }
+
+    try {
+
+        const url = new URL(
+            String(value),
+            window.location.href
+        );
+
+        if (
+            url.protocol === "https:" ||
+            url.protocol === "http:"
+        ) {
+            return url.href;
+        }
+
+    } catch (error) {
+        console.warn("Invalid URL:", value);
+    }
+
+    return "";
+}
+
+
+/* =========================================================
+   DATE HELPERS
+========================================================= */
+
+function todayString() {
+
+    const now = new Date();
+
+    const year =
+        now.getFullYear();
+
+    const month =
+        String(now.getMonth() + 1)
+            .padStart(2, "0");
+
+    const day =
+        String(now.getDate())
+            .padStart(2, "0");
+
+    return `${year}-${month}-${day}`;
+}
+
+
+function formatDate(value) {
+
+    if (!value) {
+        return "";
+    }
+
+    const date =
+        new Date(value);
+
+    if (Number.isNaN(date.getTime())) {
+        return value;
+    }
+
+    return date.toLocaleDateString(
+        "en-IN",
+        {
+            day: "2-digit",
+            month: "short",
+            year: "numeric"
+        }
+    );
+}
+
+
+/* =========================================================
+   SUPABASE CHECK
+========================================================= */
+
+function supabaseReady() {
+
+    if (
+        typeof supabaseClient === "undefined" ||
+        !supabaseClient
+    ) {
+
+        console.error(
+            "Supabase client is not available."
+        );
+
+        return false;
+    }
+
+    return true;
+}
+
+
+/* =========================================================
+   SAFE QUERY
+========================================================= */
+
+async function safeSelect(
+    table,
+    queryBuilder
+) {
+
+    if (!supabaseReady()) {
+        return [];
+    }
+
+    try {
+
+        const result =
+            await queryBuilder;
+
+        if (result.error) {
+
+            console.error(
+                `Supabase ${table} error:`,
+                result.error
+            );
+
+            return [];
+        }
+
+        return result.data || [];
+
+    } catch (error) {
+
+        console.error(
+            `Supabase ${table} exception:`,
+            error
+        );
+
+        return [];
+    }
+}
+
+
+/* =========================================================
+   INITIALIZE
+========================================================= */
+
+document.addEventListener(
+    "DOMContentLoaded",
+    async () => {
+
+        $("currentYear").textContent =
+            new Date().getFullYear();
+
+        $("appointmentDate").min =
+            todayString();
+
+        setupMobileMenu();
+
+        setupAppointmentForm();
+
+        setupWhatsAppAppointment();
+
+        setupModal();
+
+        await loadPublicWebsite();
+
+        setTimeout(() => {
+
+            $("siteLoader")
+                ?.classList
+                .add("hide");
+
+        }, 350);
+
+    }
+);
+
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+
+function setupMobileMenu() {
+
+    const button =
+        $("menuBtn");
+
+    const nav =
+        $("navLinks");
+
+    if (!button || !nav) {
+        return;
+    }
+
+    button.addEventListener(
+        "click",
+        () => {
+
+            nav.classList.toggle("open");
+
+        }
+    );
+
+
+    nav.querySelectorAll("a")
+        .forEach(link => {
+
+            link.addEventListener(
+                "click",
+                () => {
+
+                    nav.classList.remove(
+                        "open"
+                    );
+
+                }
+            );
+
+        });
+
+}
+
+
+/* =========================================================
+   LOAD EVERYTHING
+========================================================= */
+
+async function loadPublicWebsite() {
+
+    await Promise.allSettled([
+
+        loadSettings(),
+
+        loadCategories(),
+
+        loadServices(),
+
+        loadOffers(),
+
+        loadGallery(),
+
+        loadBrideGallery(),
+
+        loadCustomerGallery(),
+
+        loadBeforeAfter(),
+
+        loadBridalPackages(),
+
+        loadTeam(),
+
+        loadTestimonials(),
+
+        loadFAQs()
+
+    ]);
+
+}
+
+
+/* =========================================================
+   SETTINGS
+========================================================= */
+
+async function loadSettings() {
+
+    const data =
+        await safeSelect(
+            "settings",
+            supabaseClient
+                .from("settings")
+                .select(
+                    "setting_key,setting_value"
+                )
+        );
+
+    if (!data.length) {
+        return;
+    }
+
+    const settings = {};
+
+    data.forEach(row => {
+
+        if (row.setting_key) {
+
+            settings[
+                row.setting_key
+            ] =
+                row.setting_value || "";
+
+        }
+
+    });
+
+
+    if (settings.business_name) {
+
+        document.title =
+            settings.business_name;
+
+    }
+
+
+    if (settings.address) {
+
+        const address =
+            $("contactAddress");
+
+        if (address) {
+            address.textContent =
+                settings.address;
+        }
+
+    }
+
+}
+
+
+/* =========================================================
+   CATEGORIES
+========================================================= */
+
+let publicCategories = [];
+
+
+async function loadCategories() {
+
+    publicCategories =
+        await safeSelect(
+            "categories",
+            supabaseClient
+                .from("categories")
+                .select(
+                    "id,name,slug,description,image_url,display_order,active"
+                )
+                .eq("active", true)
+                .order(
+                    "display_order",
+                    {
+                        ascending: true
+                    }
+                )
+        );
+
+    renderServiceFilters();
+
+}
+
+
+/* =========================================================
+   SERVICES
+========================================================= */
+
+let publicServices = [];
+
+
+async function loadServices() {
+
+    publicServices =
+        await safeSelect(
+            "services",
+            supabaseClient
+                .from("services")
+                .select(
+                    "id,category_id,name,slug,description,price,price_label,duration_minutes,image_url,featured,active,display_order"
+                )
+                .eq("active", true)
+                .order(
+                    "display_order",
+                    {
+                        ascending: true
+                    }
+                )
+        );
+
+
+    renderServices();
+
+    populateAppointmentServices();
+
+}
+
+
+/* =========================================================
+   SERVICE FILTERS
+========================================================= */
+
+let activeServiceCategory = "all";
+
+
+function renderServiceFilters() {
+
+    const container =
+        $("serviceFilters");
+
+    if (!container) {
+        return;
+    }
+
+    let html = `
+
+        <button
+            type="button"
+            class="filter-btn active"
+            data-category="all"
+        >
+            All
+        </button>
+
+    `;
+
+
+    publicCategories.forEach(
+        category => {
+
+            html += `
+
+                <button
+                    type="button"
+                    class="filter-btn"
+                    data-category="${escapeHTML(category.id)}"
+                >
+                    ${escapeHTML(category.name)}
+                </button>
+
+            `;
+
+        }
+    );
+
+
+    container.innerHTML =
+        html;
+
+
+    container
+        .querySelectorAll(".filter-btn")
+        .forEach(button => {
+
+            button.addEventListener(
+                "click",
+                () => {
+
+                    container
+                        .querySelectorAll(".filter-btn")
+                        .forEach(
+                            item =>
+                                item.classList.remove(
+                                    "active"
+                                )
+                        );
+
+                    button.classList.add(
+                        "active"
+                    );
+
+                    activeServiceCategory =
+                        button.dataset.category;
+
+                    renderServices();
+
+                }
+            );
+
+        });
+
+}
+
+
+/* =========================================================
+   RENDER SERVICES
+========================================================= */
+
+function renderServices() {
+
+    const container =
+        $("servicesGrid");
+
+    if (!container) {
+        return;
+    }
+
+
+    const search =
+        (
+            $("serviceSearch")
+                ?.value || ""
+        )
+        .trim()
+        .toLowerCase();
+
+
+    let filtered =
+        publicServices.filter(
+            service => {
+
+                const categoryMatch =
+                    activeServiceCategory === "all" ||
+                    service.category_id ===
+                        activeServiceCategory;
+
+                const text =
+                    `${service.name || ""}
+                     ${service.description || ""}`
+                    .toLowerCase();
+
+                const searchMatch =
+                    !search ||
+                    text.includes(search);
+
+                return (
+                    categoryMatch &&
+                    searchMatch
+                );
+
+            }
+        );
+
+
+    if (!filtered.length) {
+
+        container.innerHTML = `
+
+            <div class="empty-state"
+                 style="grid-column:1/-1;">
+
+                <strong>
+                    No services available
+                </strong>
+
+                Services added through the
+                admin panel will appear here.
+
+            </div>
+
+        `;
+
+        return;
+    }
+
+
+    container.innerHTML =
+        filtered
+            .map(
+                service =>
+                    serviceCard(service)
+            )
+            .join("");
+
+
+    container
+        .querySelectorAll(
+            "[data-service-id]"
+        )
+        .forEach(card => {
+
+            card.addEventListener(
+                "click",
+                () => {
+
+                    const id =
+                        card.dataset.serviceId;
+
+                    const service =
+                        publicServices.find(
+                            item =>
+                                item.id === id
+                        );
+
+                    if (service) {
+                        openServiceModal(
+                            service
+                        );
+                    }
+
+                }
+            );
+
+        });
+
+}
+
+
+/* =========================================================
+   SERVICE CARD
+========================================================= */
+
+function serviceCard(service) {
+
+    const image =
+        safeUrl(service.image_url);
+
+    const category =
+        publicCategories.find(
+            category =>
+                category.id ===
+                service.category_id
+        );
+
+
+    const price =
+        service.price !== null &&
+        service.price !== undefined &&
+        service.price !== ""
+            ? `₹${escapeHTML(service.price)}`
+            : escapeHTML(
+                service.price_label ||
+                "Price on enquiry"
+            );
+
+
+    const duration =
+        service.duration_minutes
+            ? `${escapeHTML(
+                service.duration_minutes
+            )} min`
+            : "";
+
+
+    return `
+
+        <article
+            class="service-card"
+            data-service-id="${escapeHTML(service.id)}"
+        >
+
+            <div class="service-image">
+
+                ${
+                    image
+                    ?
+                    `
+                        <img
+                            src="${escapeHTML(image)}"
+                            alt="${escapeHTML(service.name)}"
+                            loading="lazy"
+                        >
+                    `
+                    :
+                    `
+                        <div class="service-placeholder">
+                            ${escapeHTML(
+                                service.name
+                            )}
+                        </div>
+                    `
+                }
+
+            </div>
+
+
+            <div class="service-body">
+
+                <div class="eyebrow">
+                    ${escapeHTML(
+                        category?.name || "BEAUTY SERVICE"
+                    )}
+                </div>
+
+                <h3>
+                    ${escapeHTML(service.name)}
+                </h3>
+
+                <p>
+                    ${escapeHTML(
+                        service.description || ""
+                    )}
+                </p>
+
+
+                <div class="service-meta">
+
+                    <span class="price">
+                        ${price}
+                    </span>
+
+                    ${
+                        duration
+                        ?
+                        `
+                            <span class="duration">
+                                ${duration}
+                            </span>
+                        `
+                        :
+                        ""
+                    }
+
+                </div>
+
+            </div>
+
+        </article>
+
+    `;
+
+}
+
+
+/* =========================================================
+   SERVICE SEARCH
+========================================================= */
+
+$("serviceSearch")
+    ?.addEventListener(
+        "input",
+        renderServices
+    );
+
+
+/* =========================================================
+   SERVICE MODAL
+========================================================= */
+
+function setupModal() {
+
+    $("closeServiceModal")
+        ?.addEventListener(
+            "click",
+            closeServiceModal
+        );
+
+
+    $("serviceModal")
+        ?.addEventListener(
+            "click",
+            event => {
+
+                if (
+                    event.target.id ===
+                    "serviceModal"
+                ) {
+
+                    closeServiceModal();
+
+                }
+
+            }
+        );
+
+}
+
+
+function openServiceModal(service) {
+
+    const modal =
+        $("serviceModal");
+
+    const content =
+        $("serviceModalContent");
+
+    if (!modal || !content) {
+        return;
+    }
+
+
+    const image =
+        safeUrl(service.image_url);
+
+
+    const price =
+        service.price !== null &&
+        service.price !== undefined &&
+        service.price !== ""
+            ? `₹${escapeHTML(service.price)}`
+            : escapeHTML(
+                service.price_label ||
+                "Price on enquiry"
+            );
+
+
+    content.innerHTML = `
+
+        ${
+            image
+            ?
+            `
+                <img
+                    src="${escapeHTML(image)}"
+                    alt="${escapeHTML(service.name)}"
+                    style="
+                        width:100%;
+                        max-height:360px;
+                        object-fit:cover;
+                        border-radius:15px;
+                        margin-bottom:20px;
+                    "
+                >
+            `
+            :
+            ""
+        }
+
+
+        <div class="eyebrow">
+            SERVICE
+        </div>
+
+
+        <h2 style="
+            font-family:'Playfair Display',serif;
+            font-size:38px;
+            font-weight:500;
+        ">
+            ${escapeHTML(service.name)}
+        </h2>
+
+
+        <p style="
+            margin-top:12px;
+            color:#746d68;
+        ">
+            ${escapeHTML(
+                service.description || ""
+            )}
+        </p>
+
+
+        <div style="
+            margin-top:18px;
+            color:#8c6d38;
+            font-weight:700;
+        ">
+            ${price}
+        </div>
+
+
+        <a
+            href="#booking"
+            class="btn btn-dark"
+            style="margin-top:25px;"
+            onclick="closeServiceModal()"
+        >
+            BOOK THIS SERVICE
+        </a>
+
+    `;
+
+
+    modal.classList.add("open");
+
+}
+
+
+function closeServiceModal() {
+
+    $("serviceModal")
+        ?.classList
+        .remove("open");
+
+}
+
+
+/* =========================================================
+   APPOINTMENT SERVICE SELECT
+========================================================= */
+
+function populateAppointmentServices() {
+
+    const select =
+        $("appointmentService");
+
+    if (!select) {
+        return;
+    }
+
+
+    select.innerHTML = `
+
+        <option value="">
+            Select a service
+        </option>
+
+        ${
+            publicServices
+                .map(
+                    service =>
+                        `
+                            <option value="${escapeHTML(service.id)}">
+                                ${escapeHTML(service.name)}
+                            </option>
+                        `
+                )
+                .join("")
+        }
+
+    `;
+
+}
+
+
+/* =========================================================
+   OFFERS
+========================================================= */
+
+async function loadOffers() {
+
+    const data =
+        await safeSelect(
+            "offers",
+            supabaseClient
+                .from("offers")
+                .select(
+                    "id,name,description,image_url,original_price,offer_price,discount_percent,valid_from,valid_until,included_services,terms,active,featured,start_date,end_date"
+                )
+                .eq("active", true)
+                .order(
+                    "created_at",
+                    {
+                        ascending: false
+                    }
+                )
+        );
+
+
+    const today =
+        todayString();
+
+
+    const validOffers =
+        data.filter(
+            offer => {
+
+                const start =
+                    offer.start_date ||
+                    offer.valid_from;
+
+                const end =
+                    offer.end_date ||
+                    offer.valid_until;
+
+
+                if (
+                    start &&
+                    String(start)
+                        .slice(0,10) > today
+                ) {
+                    return false;
+                }
+
+
+                if (
+                    end &&
+                    String(end)
+                        .slice(0,10) < today
+                ) {
+                    return false;
+                }
+
+
+                return true;
+
+            }
+        );
+
+
+    renderOffers(validOffers);
+
+}
+
+
+/* =========================================================
+   RENDER OFFERS
+========================================================= */
+
+function renderOffers(offers) {
+
+    const container =
+        $("offersGrid");
+
+    if (!container) {
+        return;
+    }
+
+
+    if (!offers.length) {
+
+        container.innerHTML = `
+
+            <div
+                class="empty-state"
+                style="
+                    grid-column:1/-1;
+                    background:rgba(255,255,255,.08);
+                    border-color:rgba(255,255,255,.15);
+                    color:#cfc6bf;
+                "
+            >
+
+                <strong style="color:#fff;">
+                    No current offers
+                </strong>
+
+                New offers added through the
+                admin panel will appear here.
+
+            </div>
+
+        `;
+
+        return;
+    }
+
+
+    container.innerHTML =
+        offers
+            .map(
+                offer => {
+
+                    const image =
+                        safeUrl(
+                            offer.image_url
+                        );
+
+
+                    const oldPrice =
+                        offer.original_price !== null &&
+                        offer.original_price !== undefined
+                            ? `
+                                <span class="old-price">
+                                    ₹${escapeHTML(
+                                        offer.original_price
+                                    )}
+                                </span>
+                              `
+                            : "";
+
+
+                    const newPrice =
+                        offer.offer_price !== null &&
+                        offer.offer_price !== undefined
+                            ? `
+                                <span class="new-price">
+                                    ₹${escapeHTML(
+                                        offer.offer_price
+                                    )}
+                                </span>
+                              `
+                            : "";
+
+
+                    const validity =
+                        offer.valid_until ||
+                        offer.end_date
+                            ? `
+                                Valid until
+                                ${escapeHTML(
+                                    formatDate(
+                                        offer.valid_until ||
+                                        offer.end_date
+                                    )
+                                )}
+                              `
+                            : "";
+
+
+                    return `
+
+                        <article class="offer-card">
+
+                            <div class="offer-image">
+
+                                ${
+                                    image
+                                    ?
+                                    `
+                                        <img
+                                            src="${escapeHTML(image)}"
+                                            alt="${escapeHTML(offer.name)}"
+                                            loading="lazy"
+                                        >
+                                    `
+                                    :
+                                    `
+                                        <div class="service-placeholder">
+                                            SPECIAL OFFER
+                                        </div>
+                                    `
+                                }
+
+                            </div>
+
+
+                            <div class="offer-body">
+
+                                <div class="eyebrow">
+                                    SPECIAL OFFER
+                                </div>
+
+                                <h3>
+                                    ${escapeHTML(
+                                        offer.name
+                                    )}
+                                </h3>
+
+
+                                <p>
+                                    ${escapeHTML(
+                                        offer.description || ""
+                                    )}
+                                </p>
+
+
+                                <div class="offer-prices">
+
+                                    ${oldPrice}
+
+                                    ${newPrice}
+
+                                </div>
+
+
+                                ${
+                                    offer.discount_percent
+                                    ?
+                                    `
+                                        <div style="
+                                            margin-top:8px;
+                                            color:#8c6d38;
+                                            font-weight:700;
+                                            font-size:13px;
+                                        ">
+                                            ${escapeHTML(
+                                                offer.discount_percent
+                                            )}% OFF
+                                        </div>
+                                    `
+                                    :
+                                    ""
+                                }
+
+
+                                ${
+                                    validity
+                                    ?
+                                    `
+                                        <div class="offer-validity">
+                                            ${validity}
+                                        </div>
+                                    `
+                                    :
+                                    ""
+                                }
+
+
+                                ${
+                                    offer.included_services
+                                    ?
+                                    `
+                                        <p style="margin-top:14px;">
+                                            ${escapeHTML(
+                                                offer.included_services
+                                            )}
+                                        </p>
+                                    `
+                                    :
+                                    ""
+                                }
+
+                            </div>
+
+                        </article>
+
+                    `;
+
+                }
+            )
+            .join("");
+
+}
+
+
+/* =========================================================
+   GALLERY
+========================================================= */
+
+async function loadGallery() {
+
+    const data =
+        await safeSelect(
+            "gallery",
+            supabaseClient
+                .from("gallery")
+                .select(
+                    "id,title,description,image_url,category,featured,visible,display_order"
+                )
+                .eq("visible", true)
+                .order(
+                    "display_order",
+                    {
+                        ascending: true
+                    }
+                )
+        );
+
+
+    renderGallery(
+        $("workGalleryGrid"),
+        data,
+        "No portfolio images yet."
+    );
+
+}
+
+
+/* =========================================================
+   BRIDE GALLERY
+========================================================= */
+
+async function loadBrideGallery() {
+
+    const data =
+        await safeSelect(
+            "bride_gallery",
+            supabaseClient
+                .from("bride_gallery")
+                .select(
+                    "id,title,description,image_url,category,photo_date,featured,visible,display_order"
+                )
+                .eq("visible", true)
+                .order(
+                    "display_order",
+                    {
+                        ascending: true
+                    }
+                )
+        );
+
+
+    renderGallery(
+        $("brideGalleryGrid"),
+        data,
+        "No bridal gallery images yet."
+    );
+
+}
+
+
+/* =========================================================
+   CUSTOMER GALLERY
+========================================================= */
+
+async function loadCustomerGallery() {
+
+    const data =
+        await safeSelect(
+            "customer_gallery",
+            supabaseClient
+                .from("customer_gallery")
+                .select(
+                    "id,customer_name,photo_url,service,testimonial,rating,photo_date,featured,visible,consent_given,display_order"
+                )
+                .eq("visible", true)
+                .eq("consent_given", true)
+                .order(
+                    "display_order",
+                    {
+                        ascending: true
+                    }
+                )
+        );
+
+
+    const container =
+        $("customerGalleryGrid");
+
+    if (!container) {
+        return;
+    }
+
+
+    if (!data.length) {
+
+        container.innerHTML = `
+
+            <div
+                class="empty-state"
+                style="grid-column:1/-1;"
+            >
+
+                <strong>
+                    No customer photos yet
+                </strong>
+
+                Customer photos will appear
+                after they are uploaded and
+                approved in the admin panel.
+
+            </div>
+
+        `;
+
+        return;
+    }
+
+
+    container.innerHTML =
+        data
+            .map(
+                item => {
+
+                    const image =
+                        safeUrl(
+                            item.photo_url
+                        );
+
+
+                    const stars =
+                        item.rating
+                            ? "★".repeat(
+                                Math.min(
+                                    5,
+                                    Math.max(
+                                        0,
+                                        Number(
+                                            item.rating
+                                        )
+                                    )
+                                )
+                              )
+                            : "";
+
+
+                    return `
+
+                        <article
+                            class="gallery-item"
+                        >
+
+                            ${
+                                image
+                                ?
+                                `
+                                    <img
+                                        src="${escapeHTML(image)}"
+                                        alt="${escapeHTML(
+                                            item.customer_name ||
+                                            "Customer"
+                                        )}"
+                                        loading="lazy"
+                                    >
+                                `
+                                :
+                                ""
+                            }
+
+
+                            <div class="gallery-caption">
+
+                                <strong>
+                                    ${escapeHTML(
+                                        item.customer_name ||
+                                        "Customer"
+                                    )}
+                                </strong>
+
+
+                                ${
+                                    item.service
+                                    ?
+                                    `
+                                        <span>
+                                            ${escapeHTML(
+                                                item.service
+                                            )}
+                                        </span>
+                                    `
+                                    :
+                                    ""
+                                }
+
+
+                                ${
+                                    stars
+                                    ?
+                                    `
+                                        <span>
+                                            ${stars}
+                                        </span>
+                                    `
+                                    :
+                                    ""
+                                }
+
+                            </div>
+
+                        </article>
+
+                    `;
+
+                }
+            )
+            .join("");
+
+}
+
+
+/* =========================================================
+   GENERIC GALLERY RENDER
+========================================================= */
+
+function renderGallery(
+    container,
+    items,
+    emptyText
+) {
+
+    if (!container) {
+        return;
+    }
+
+
+    if (!items.length) {
+
+        container.innerHTML = `
+
+            <div
+                class="empty-state"
+                style="grid-column:1/-1;"
+            >
+
+                <strong>
+                    ${escapeHTML(emptyText)}
+                </strong>
+
+                Images uploaded through the
+                admin panel will appear here.
+
+            </div>
+
+        `;
+
+        return;
+    }
+
+
+    container.innerHTML =
+        items
+            .map(
+                item => {
+
+                    const image =
+                        safeUrl(
+                            item.image_url
+                        );
+
+
+                    return `
+
+                        <article
+                            class="gallery-item"
+                        >
+
+                            ${
+                                image
+                                ?
+                                `
+                                    <img
+                                        src="${escapeHTML(image)}"
+                                        alt="${escapeHTML(
+                                            item.title ||
+                                            item.category ||
+                                            "Manju's The World of Glamour"
+                                        )}"
+                                        loading="lazy"
+                                    >
+                                `
+                                :
+                                ""
+                            }
+
+
+                            <div class="gallery-caption">
+
+                                ${
+                                    item.title
+                                    ?
+                                    `
+                                        <strong>
+                                            ${escapeHTML(
+                                                item.title
+                                            )}
+                                        </strong>
+                                    `
+                                    :
+                                    ""
+                                }
+
+
+                                ${
+                                    item.category
+                                    ?
+                                    `
+                                        <span>
+                                            ${escapeHTML(
+                                                item.category
+                                            )}
+                                        </span>
+                                    `
+                                    :
+                                    ""
+                                }
+
+                            </div>
+
+                        </article>
+
+                    `;
+
+                }
+            )
+            .join("");
+
+}
+
+
+/* =========================================================
+   BEFORE / AFTER
+========================================================= */
+
+async function loadBeforeAfter() {
+
+    const data =
+        await safeSelect(
+            "before_after",
+            supabaseClient
+                .from("before_after")
+                .select(
+                    "id,title,description,before_image_url,after_image_url,category,featured,visible,display_order"
+                )
+                .eq("visible", true)
+                .order(
+                    "display_order",
+                    {
+                        ascending: true
+                    }
+                )
+        );
+
+
+    const container =
+        $("beforeAfterGrid");
+
+    if (!container) {
+        return;
+    }
+
+
+    if (!data.length) {
+
+        container.innerHTML = `
+
+            <div
+                class="empty-state"
+                style="grid-column:1/-1;"
+            >
+
+                <strong>
+                    No transformations yet
+                </strong>
+
+                Before and after images uploaded
+                through the admin panel will appear here.
+
+            </div>
+
+        `;
+
+        return;
+    }
+
+
+    container.innerHTML =
+        data
+            .map(
+                item => {
+
+                    const before =
+                        safeUrl(
+                            item.before_image_url
+                        );
+
+                    const after =
+                        safeUrl(
+                            item.after_image_url
+                        );
+
+
+                    return `
+
+                        <article
+                            class="before-after-card"
+                        >
+
+                            <div
+                                class="before-after-images"
+                            >
+
+                                <div>
+
+                                    ${
+                                        before
+                                        ?
+                                        `
+                                            <img
+                                                src="${escapeHTML(before)}"
+                                                alt="Before"
+                                                loading="lazy"
+                                            >
+                                        `
+                                        :
+                                        ""
+                                    }
+
+                                    <span
+                                        class="before-after-label"
+                                    >
+                                        BEFORE
+                                    </span>
+
+                                </div>
+
+
+                                <div>
+
+                                    ${
+                                        after
+                                        ?
+                                        `
+                                            <img
+                                                src="${escapeHTML(after)}"
+                                                alt="After"
+                                                loading="lazy"
+                                            >
+                                        `
+                                        :
+                                        ""
+                                    }
+
+                                    <span
+                                        class="before-after-label"
+                                    >
+                                        AFTER
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            ${
+                                item.title
+                                ?
+                                `
+                                    <h3>
+                                        ${escapeHTML(
+                                            item.title
+                                        )}
+                                    </h3>
+                                `
+                                :
+                                ""
+                            }
+
+
+                            ${
+                                item.description
+                                ?
+                                `
+                                    <p>
+                                        ${escapeHTML(
+                                            item.description
+                                        )}
+                                    </p>
+                                `
+                                :
+                                ""
+                            }
+
+                        </article>
+
+                    `;
+
+                }
+            )
+            .join("");
+
+}
+
+
+/* =========================================================
+   BRIDAL PACKAGES
+========================================================= */
+
+async function loadBridalPackages() {
+
+    const data =
+        await safeSelect(
+            "bridal_packages",
+            supabaseClient
+                .from("bridal_packages")
+                .select(
+                    "id,name,description,image_url,price,price_label,included_services,duration,featured,active,display_order"
+                )
+                .eq("active", true)
+                .order(
+                    "display_order",
+                    {
+                        ascending: true
+                    }
+                )
+        );
+
+
+    const container =
+        $("bridalPackagesGrid");
+
+    if (!container) {
+        return;
+    }
+
+
+    if (!data.length) {
+
+        container.innerHTML = `
+
+            <div
+                class="empty-state"
+                style="grid-column:1/-1;"
+            >
+
+                <strong>
+                    Bridal packages coming soon
+                </strong>
+
+                Packages added from the admin panel
+                will appear here.
+
+            </div>
+
+        `;
+
+        return;
+    }
+
+
+    container.innerHTML =
+        data
+            .map(
+                item => {
+
+                    const image =
+                        safeUrl(
+                            item.image_url
+                        );
+
+
+                    const price =
+                        item.price !== null &&
+                        item.price !== undefined &&
+                        item.price !== ""
+                            ? `₹${escapeHTML(item.price)}`
+                            : escapeHTML(
+                                item.price_label ||
+                                "Price on enquiry"
+                            );
+
+
+                    return `
+
+                        <article
+                            class="bridal-card"
+                        >
+
+                            <div
+                                class="bridal-image"
+                            >
+
+                                ${
+                                    image
+                                    ?
+                                    `
+                                        <img
+                                            src="${escapeHTML(image)}"
+                                            alt="${escapeHTML(item.name)}"
+                                            loading="lazy"
+                                        >
+                                    `
+                                    :
+                                    `
+                                        <div class="service-placeholder">
+                                            BRIDAL PACKAGE
+                                        </div>
+                                    `
+                                }
+
+                            </div>
+
+
+                            <div class="bridal-body">
+
+                                <div class="eyebrow">
+                                    BRIDAL PACKAGE
+                                </div>
+
+                                <h3>
+                                    ${escapeHTML(
+                                        item.name
+                                    )}
+                                </h3>
+
+
+                                <p>
+                                    ${escapeHTML(
+                                        item.description || ""
+                                    )}
+                                </p>
+
+
+                                <div class="bridal-price">
+                                    ${price}
+                                </div>
+
+
+                                ${
+                                    item.duration
+                                    ?
+                                    `
+                                        <p>
+                                            Duration:
+                                            ${escapeHTML(
+                                                item.duration
+                                            )}
+                                        </p>
+                                    `
+                                    :
+                                    ""
+                                }
+
+
+                                ${
+                                    item.included_services
+                                    ?
+                                    `
+                                        <p>
+                                            ${escapeHTML(
+                                                item.included_services
+                                            )}
+                                        </p>
+                                    `
+                                    :
+                                    ""
+                                }
+
+                            </div>
+
+                        </article>
+
+                    `;
+
+                }
+            )
+            .join("");
+
+}
+
+
+/* =========================================================
+   TEAM
+========================================================= */
+
+async function loadTeam() {
+
+    const data =
+        await safeSelect(
+            "team",
+            supabaseClient
+                .from("team")
+                .select(
+                    "id,name,role,bio,image_url,instagram_url,display_order"
+                )
+                .eq("active", true)
+                .order(
+                    "display_order",
+                    {
+                        ascending: true
+                    }
+                )
+        );
+
+
+    const container =
+        $("teamGrid");
+
+    if (!container) {
+        return;
+    }
+
+
+    if (!data.length) {
+
+        container.innerHTML = `
+
+            <div
+                class="empty-state"
+                style="grid-column:1/-1;"
+            >
+
+                <strong>
+                    Team information coming soon
+                </strong>
+
+                Team members added through the
+                admin panel will appear here.
+
+            </div>
+
+        `;
+
+        return;
+    }
+
+
+    container.innerHTML =
+        data
+            .map(
+                member => {
+
+                    const image =
+                        safeUrl(
+                            member.image_url
+                        );
+
+
+                    const instagram =
+                        safeUrl(
+                            member.instagram_url
+                        );
+
+
+                    return `
+
+                        <article
+                            class="team-card"
+                        >
+
+                            <div
+                                class="team-image"
+                            >
+
+                                ${
+                                    image
+                                    ?
+                                    `
+                                        <img
+                                            src="${escapeHTML(image)}"
+                                            alt="${escapeHTML(member.name)}"
+                                            loading="lazy"
+                                        >
+                                    `
+                                    :
+                                    `
+                                        <div class="service-placeholder">
+                                            ${escapeHTML(
+                                                member.name
+                                            )}
+                                        </div>
+                                    `
+                                }
+
+                            </div>
+
+
+                            <div
+                                class="team-body"
+                            >
+
+                                <h3>
+                                    ${escapeHTML(
+                                        member.name
+                                    )}
+                                </h3>
+
+
+                                ${
+                                    member.role
+                                    ?
+                                    `
+                                        <div class="team-role">
+                                            ${escapeHTML(
+                                                member.role
+                                            )}
+                                        </div>
+                                    `
+                                    :
+                                    ""
+                                }
+
+
+                                ${
+                                    member.bio
+                                    ?
+                                    `
+                                        <p>
+                                            ${escapeHTML(
+                                                member.bio
+                                            )}
+                                        </p>
+                                    `
+                                    :
+                                    ""
+                                }
+
+
+                                ${
+                                    instagram
+                                    ?
+                                    `
+                                        <a
+                                            href="${escapeHTML(instagram)}"
+                                            target="_blank"
+                                            rel="noopener"
+                                            class="btn btn-outline"
+                                            style="
+                                                margin-top:15px;
+                                                min-height:38px;
+                                                padding:8px 15px;
+                                            "
+                                        >
+                                            Instagram
+                                        </a>
+                                    `
+                                    :
+                                    ""
+                                }
+
+                            </div>
+
+                        </article>
+
+                    `;
+
+                }
+            )
+            .join("");
+
+}
+
+
+/* =========================================================
+   TESTIMONIALS
+========================================================= */
+
+async function loadTestimonials() {
+
+    const data =
+        await safeSelect(
+            "testimonials",
+            supabaseClient
+                .from("testimonials")
+                .select(
+                    "id,customer_name,testimonial,rating,image_url,service,featured,visible"
+                )
+                .eq("visible", true)
+                .order(
+                    "created_at",
+                    {
+                        ascending: false
+                    }
+                )
+        );
+
+
+    const container =
+        $("reviewsGrid");
+
+    if (!container) {
+        return;
+    }
+
+
+    if (!data.length) {
+
+        container.innerHTML = `
+
+            <div
+                class="empty-state"
+                style="grid-column:1/-1;"
+            >
+
+                <strong>
+                    Reviews coming soon
+                </strong>
+
+                Customer testimonials added through
+                the admin panel will appear here.
+
+            </div>
+
+        `;
+
+        return;
+    }
+
+
+    container.innerHTML =
+        data
+            .map(
+                review => {
+
+                    const image =
+                        safeUrl(
+                            review.image_url
+                        );
+
+
+                    const rating =
+                        Math.min(
+                            5,
+                            Math.max(
+                                0,
+                                Number(
+                                    review.rating || 0
+                                )
+                            )
+                        );
+
+
+                    const stars =
+                        rating
+                            ? "★".repeat(rating)
+                            : "";
+
+
+                    return `
+
+                        <article
+                            class="review-card"
+                        >
+
+                            ${
+                                stars
+                                ?
+                                `
+                                    <div class="stars">
+                                        ${stars}
+                                    </div>
+                                `
+                                :
+                                ""
+                            }
+
+
+                            <blockquote>
+                                “${escapeHTML(
+                                    review.testimonial
+                                )}”
+                            </blockquote>
+
+
+                            <div
+                                class="review-author"
+                            >
+
+                                <div
+                                    class="review-avatar"
+                                >
+
+                                    ${
+                                        image
+                                        ?
+                                        `
+                                            <img
+                                                src="${escapeHTML(image)}"
+                                                alt="${escapeHTML(
+                                                    review.customer_name
+                                                )}"
+                                                loading="lazy"
+                                            >
+                                        `
+                                        :
+                                        ""
+                                    }
+
+                                </div>
+
+
+                                <div>
+
+                                    <strong>
+                                        ${escapeHTML(
+                                            review.customer_name
+                                        )}
+                                    </strong>
+
+
+                                    ${
+                                        review.service
+                                        ?
+                                        `
+                                            <span>
+                                                ${escapeHTML(
+                                                    review.service
+                                                )}
+                                            </span>
+                                        `
+                                        :
+                                        ""
+                                    }
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    `;
+
+                }
+            )
+            .join("");
+
+}
+
+
+/* =========================================================
+   FAQ
+========================================================= */
+
+async function loadFAQs() {
+
+    const data =
+        await safeSelect(
+            "faqs",
+            supabaseClient
+                .from("faqs")
+                .select(
+                    "id,question,answer,display_order,active"
+                )
+                .eq("active", true)
+                .order(
+                    "display_order",
+                    {
+                        ascending: true
+                    }
+                )
+        );
+
+
+    const container =
+        $("faqList");
+
+    if (!container) {
+        return;
+    }
+
+
+    if (!data.length) {
+
+        container.innerHTML = `
+
+            <div class="empty-state">
+
+                <strong>
+                    FAQs coming soon
+                </strong>
+
+                Questions added through the admin
+                panel will appear here.
+
+            </div>
+
+        `;
+
+        return;
+    }
+
+
+    container.innerHTML =
+        data
+            .map(
+                (faq, index) => `
+
+                    <div
+                        class="faq-item"
+                        data-faq="${index}"
+                    >
+
+                        <button
+                            type="button"
+                            class="faq-question"
+                        >
+
+                            <span>
+                                ${escapeHTML(
+                                    faq.question
+                                )}
+                            </span>
+
+                            <span>
+                                +
+                            </span>
+
+                        </button>
+
+
+                        <div class="faq-answer">
+
+                            ${escapeHTML(
+                                faq.answer
+                            )}
+
+                        </div>
+
+                    </div>
+
+                `
+            )
+            .join("");
+
+
+    container
+        .querySelectorAll(
+            ".faq-question"
+        )
+        .forEach(button => {
+
+            button.addEventListener(
+                "click",
+                () => {
+
+                    const item =
+                        button.closest(
+                            ".faq-item"
+                        );
+
+                    item.classList.toggle(
+                        "open"
+                    );
+
+                }
+            );
+
+        });
+
+}
+
+
+/* =========================================================
+   APPOINTMENT FORM
+========================================================= */
+
+function setupAppointmentForm() {
+
+    const form =
+        $("appointmentForm");
+
+    if (!form) {
+        return;
+    }
+
+
+    form.addEventListener(
+        "submit",
+        async event => {
+
+            event.preventDefault();
+
+
+            const submit =
+                $("appointmentSubmit");
+
+            const message =
+                $("appointmentMessage");
+
+
+            const customerName =
+                $("appointmentName")
+                    .value
+                    .trim();
+
+            const phone =
+                $("appointmentPhone")
+                    .value
+                    .trim();
+
+            const email =
+                $("appointmentEmail")
+                    .value
+                    .trim();
+
+            const serviceId =
+                $("appointmentService")
+                    .value || null;
+
+            const date =
+                $("appointmentDate")
+                    .value || null;
+
+            const time =
+                $("appointmentTime")
+                    .value || null;
+
+            const userMessage =
+                $("appointmentMessage")
+                    .value
+                    .trim();
+
+            const consent =
+                $("privacyConsent")
+                    .checked;
+
+
+            if (!consent) {
+
+                showAppointmentMessage(
+                    "Please accept the privacy consent.",
+                    "error"
+                );
+
+                return;
+            }
+
+
+            submit.disabled = true;
+
+            submit.textContent =
+                "SENDING...";
+
+
+            try {
+
+                const result =
+                    await supabaseClient
+                        .from("appointments")
+                        .insert({
+
+                            service_id:
+                                serviceId,
+
+                            customer_name:
+                                customerName,
+
+                            phone:
+                                phone,
+
+                            email:
+                                email || null,
+
+                            appointment_date:
+                                date,
+
+                            appointment_time:
+                                time || null,
+
+                            message:
+                                userMessage || null,
+
+                            status:
+                                "New",
+
+                            whatsapp_requested:
+                                false,
+
+                            privacy_consent:
+                                true
+
+                        });
+
+
+                if (result.error) {
+                    throw result.error;
+                }
+
+
+                showAppointmentMessage(
+                    "Your appointment request has been sent successfully.",
+                    "success"
+                );
+
+
+                form.reset();
+
+
+                $("appointmentDate")
+                    .min =
+                    todayString();
+
+
+            } catch (error) {
+
+                console.error(
+                    "Appointment error:",
+                    error
+                );
+
+
+                showAppointmentMessage(
+                    error.message ||
+                    "Unable to send appointment request.",
+                    "error"
+                );
+
+            } finally {
+
+                submit.disabled =
+                    false;
+
+                submit.textContent =
+                    "SEND APPOINTMENT REQUEST";
+
+            }
+
+        }
+    );
+
+}
+
+
+/* =========================================================
+   APPOINTMENT MESSAGE
+========================================================= */
+
+function showAppointmentMessage(
+    text,
+    type
+) {
+
+    const element =
+        $("appointmentMessage");
+
+    if (!element) {
+        return;
+    }
+
+
+    element.textContent =
+        text;
+
+    element.className =
+        `form-message ${type}`;
+
+}
+
+
+/* =========================================================
+   WHATSAPP APPOINTMENT
+========================================================= */
+
+function setupWhatsAppAppointment() {
+
+    const button =
+        $("whatsappAppointment");
+
+    if (!button) {
+        return;
+    }
+
+
+    button.addEventListener(
+        "click",
+        async () => {
+
+            const name =
+                $("appointmentName")
+                    .value
+                    .trim();
+
+            const phone =
+                $("appointmentPhone")
+                    .value
+                    .trim();
+
+            const email =
+                $("appointmentEmail")
+                    .value
+                    .trim();
+
+            const serviceSelect =
+                $("appointmentService");
+
+            const serviceId =
+                serviceSelect.value;
+
+            const service =
+                publicServices.find(
+                    item =>
+                        item.id ===
+                        serviceId
+                );
+
+
+            const date =
+                $("appointmentDate")
+                    .value;
+
+            const time =
+                $("appointmentTime")
+                    .value;
+
+            const message =
+                $("appointmentMessage")
+                    .value
+                    .trim();
+
+
+            if (!name || !phone || !date) {
+
+                showAppointmentMessage(
+                    "Please enter your name, phone number and preferred date first.",
+                    "error"
+                );
+
+                return;
+            }
+
+
+            const whatsappText =
+
+`Hello Manju's The World of Glamour,
+
+I would like to request an appointment.
+
+Name: ${name}
+
+Phone: ${phone}
+
+Email: ${email || "Not provided"}
+
+Service: ${service?.name || "Not selected"}
+
+Preferred Date: ${date}
+
+Preferred Time: ${time || "Not specified"}
+
+Message: ${message || "None"}
+
+Thank you.`;
+
+
+            const url =
+                `https://wa.me/${MANJU.whatsapp}?text=` +
+                encodeURIComponent(
+                    whatsappText
+                );
+
+
+            window.open(
+                url,
+                "_blank",
+                "noopener"
+            );
+
+        }
+    );
+
+}
+
+
+/* =========================================================
+   ERROR HANDLING
+========================================================= */
+
+window.addEventListener(
+    "error",
+    event => {
+
+        console.error(
+            "Website error:",
+            event.error ||
+            event.message
+        );
+
+    }
+);
+
+
+window.addEventListener(
+    "unhandledrejection",
+    event => {
+
+        console.error(
+            "Unhandled promise:",
+            event.reason
+        );
+
+    }
+);
+
+</script>
+
+</body>
+</html>
