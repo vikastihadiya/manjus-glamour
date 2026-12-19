@@ -1521,6 +1521,90 @@
             }
         }
 
+    
+        /* =====================================================
+           IMAGE LIGHTBOX
+           Click website photos to view them in a large overlay.
+        ====================================================== */
+        .site-image-lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 100000;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            background: rgba(18, 15, 13, .94);
+            cursor: zoom-out;
+        }
+
+        .site-image-lightbox.is-open {
+            display: flex;
+        }
+
+        .site-image-lightbox img {
+            display: block;
+            max-width: min(94vw, 1450px);
+            max-height: 88vh;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            border-radius: 10px;
+            box-shadow: 0 18px 60px rgba(0, 0, 0, .4);
+            cursor: default;
+        }
+
+        .site-image-lightbox-close {
+            position: absolute;
+            top: 14px;
+            right: 22px;
+            width: 46px;
+            height: 46px;
+            border: 0;
+            border-radius: 50%;
+            background: rgba(255,255,255,.14);
+            color: #fff;
+            font-size: 34px;
+            line-height: 1;
+            cursor: pointer;
+        }
+
+        .site-image-lightbox-close:hover {
+            background: rgba(255,255,255,.25);
+        }
+
+        .site-image-lightbox-hint {
+            position: absolute;
+            bottom: 16px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: rgba(255,255,255,.75);
+            font-size: 12px;
+            text-align: center;
+        }
+
+        /* Images that can be enlarged */
+        .service-image img,
+        .site-image-lightbox-trigger {
+            cursor: zoom-in;
+        }
+
+        @media (max-width: 600px) {
+            .site-image-lightbox {
+                padding: 12px;
+            }
+
+            .site-image-lightbox img {
+                max-width: 96vw;
+                max-height: 82vh;
+            }
+
+            .site-image-lightbox-close {
+                top: 10px;
+                right: 10px;
+            }
+        }
+
     </style>
 </head>
 
@@ -2889,6 +2973,58 @@ async function safeSelect(
 }
 
 
+
+/* =========================================================
+   WEBSITE IMAGE LIGHTBOX
+   Delegated handling supports photos loaded from Supabase
+   after the page has rendered.
+========================================================= */
+function setupWebsiteImageLightbox() {
+    const overlay = document.getElementById("siteImageLightbox");
+    const enlargedImage = document.getElementById("siteLightboxImage");
+    const closeButton = overlay?.querySelector(".site-image-lightbox-close");
+
+    if (!overlay || !enlargedImage || overlay.dataset.ready === "true") return;
+    overlay.dataset.ready = "true";
+
+    function closeLightbox() {
+        overlay.classList.remove("is-open");
+        overlay.setAttribute("aria-hidden", "true");
+        enlargedImage.removeAttribute("src");
+        document.body.style.overflow = "";
+    }
+
+    document.addEventListener("click", event => {
+        const image = event.target.closest(
+            "main img, section img, .service-image img, .gallery img, .bridal-grid img, .team-grid img, .testimonial img"
+        );
+
+        if (!image || !image.src || image.closest("#siteImageLightbox")) return;
+
+        // Do not hijack images that are part of a navigation link.
+        if (image.closest("a")) return;
+
+        enlargedImage.src = image.currentSrc || image.src;
+        enlargedImage.alt = image.alt || "Enlarged photo";
+        overlay.classList.add("is-open");
+        overlay.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+    });
+
+    closeButton?.addEventListener("click", closeLightbox);
+
+    overlay.addEventListener("click", event => {
+        if (event.target === overlay) closeLightbox();
+    });
+
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape" && overlay.classList.contains("is-open")) {
+            closeLightbox();
+        }
+    });
+}
+
+
 /* =========================================================
    INITIALIZE
 ========================================================= */
@@ -2910,6 +3046,8 @@ document.addEventListener(
         setupWhatsAppAppointment();
 
         setupModal();
+
+        setupWebsiteImageLightbox();
 
         await loadPublicWebsite();
 
@@ -5438,6 +5576,25 @@ window.addEventListener(
 );
 
 </script>
+
+
+<!-- WEBSITE IMAGE LIGHTBOX -->
+<div
+    id="siteImageLightbox"
+    class="site-image-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Enlarged photo viewer"
+    aria-hidden="true"
+>
+    <button
+        type="button"
+        class="site-image-lightbox-close"
+        aria-label="Close enlarged photo"
+    >&times;</button>
+    <img id="siteLightboxImage" src="" alt="Enlarged photo">
+    <span class="site-image-lightbox-hint">Click outside the photo or press Escape to close</span>
+</div>
 
 </body>
 </html>
