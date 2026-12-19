@@ -1,3 +1,4 @@
+
 /* ============================================================
    MANJU'S THE WORLD OF GLAMOUR
    ADMIN PANEL — MATCHED VERSION
@@ -958,6 +959,7 @@ async function loadServices() {
                                 <th>Duration</th>
                                 <th>Featured</th>
                                 <th>Active</th>
+
                                 <th>Action</th>
                             </tr>
                         </thead>
@@ -1178,26 +1180,6 @@ function showGalleryForm(id = null) {
         ? galleryData.find(item => item.id === id)
         : null;
 
-    document.getElementById("galleryFormArea").innerHTML = `
-        <div class="admin-form-card">
-            <div class="form-header">
-                <h3>${existing ? "Edit Gallery Image" : "Add Gallery Image"}</h3>
-                <button class="close-btn" onclick="closeGalleryForm()">×</button>
-            </div>
-
-            <form id="galleryForm"
-                  onsubmit="saveGalleryImage(event, '${escapeAttr(existing?.id || "")}')">
-
-                <div class="form-grid">
-
-                    <div class="form-group">
-                        <label>Title</label>
-                        <input
-                            type="text"
-                            id="galleryTitle"
-                            value="${escapeAttr(existing?.title || "")}" 
-                            placeholder="Bridal Makeup"
-                        >
                     </div>
 
                     <div class="form-group">
@@ -1438,6 +1420,8 @@ async function saveGalleryImage(event, id = "") {
         showToast(
             error.message || "Could not save gallery image.",
             "error"
+        );
+
         );
 
     } finally {
@@ -1918,6 +1902,7 @@ async function saveOffer(event, id = "") {
 
         const fileInput =
             document.getElementById(
+
                 "offerImageFile"
             );
         let imageUrl =
@@ -2158,6 +2143,7 @@ async function loadOffers() {
                                 ).toLocaleString("en-IN")}
                             </p>
                             `
+
                             : ""
                         }
 
@@ -2398,6 +2384,7 @@ async function saveSettings() {
         }
 
         showMessage("Website settings saved successfully.");
+
         await loadSettings();
 
     } catch (error) {
@@ -2466,7 +2453,58 @@ window.saveSettings = saveSettings;
    STARTUP
    ============================================================ */
 
+
+/* ============================================================
+   IMAGE LIGHTBOX
+   Works with admin gallery cards, thumbnails and image previews.
+   Uses delegated clicks so images loaded later also work.
+   ============================================================ */
+function setupAdminImageLightbox() {
+    const overlay = $("adminImageLightbox");
+    const enlargedImage = $("adminLightboxImage");
+    const closeButton = overlay?.querySelector(".image-lightbox-close");
+
+    if (!overlay || !enlargedImage || overlay.dataset.ready === "true") return;
+    overlay.dataset.ready = "true";
+
+    function closeLightbox() {
+        overlay.classList.remove("is-open");
+        overlay.setAttribute("aria-hidden", "true");
+        enlargedImage.removeAttribute("src");
+        document.body.style.overflow = "";
+    }
+
+    document.addEventListener("click", event => {
+        const image = event.target.closest(
+            ".admin-card-image, .image-preview img, .current-image-preview img, .image-thumb"
+        );
+
+        if (!image || !image.src || image.closest("#adminImageLightbox")) return;
+
+        enlargedImage.src = image.currentSrc || image.src;
+        enlargedImage.alt = image.alt || "Enlarged image";
+        overlay.classList.add("is-open");
+        overlay.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+    });
+
+    closeButton?.addEventListener("click", closeLightbox);
+
+    overlay.addEventListener("click", event => {
+        if (event.target === overlay) closeLightbox();
+    });
+
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape" && overlay.classList.contains("is-open")) {
+            closeLightbox();
+        }
+    });
+}
+
+
 document.addEventListener("DOMContentLoaded", async () => {
+
+    setupAdminImageLightbox();
 
     console.log(
         "Manju Admin Panel loaded — matched version"
@@ -2827,6 +2865,7 @@ function managedFieldMarkup(field, record) {
     }
 
     if (field.type === "textarea") {
+
         return `
             <label class="form-field">
                 <span>${escapeHTML(field.label)}${field.required ? " *" : ""}</span>
@@ -3047,3 +3086,24 @@ async function saveManagedRecord(event, moduleName) {
 async function loadCategoriesForSelect() {
     return await getCategories();
 }
+
+    document.getElementById("galleryFormArea").innerHTML = `
+        <div class="admin-form-card">
+            <div class="form-header">
+                <h3>${existing ? "Edit Gallery Image" : "Add Gallery Image"}</h3>
+                <button class="close-btn" onclick="closeGalleryForm()">×</button>
+            </div>
+
+            <form id="galleryForm"
+                  onsubmit="saveGalleryImage(event, '${escapeAttr(existing?.id || "")}')">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Title</label>
+                        <input
+                            type="text"
+                            id="galleryTitle"
+                            value="${escapeAttr(existing?.title || "")}" 
+                            placeholder="Bridal Makeup"
+                        >
